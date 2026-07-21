@@ -1,3 +1,3 @@
-class Log {
+class register {
   
 }
