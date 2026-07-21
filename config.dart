@@ -1,3 +1,3 @@
 class Config {
-  static String baseURL = 'https://staging.damairport.gov.sy/home';
+  static String baseURL = 'https://damairport.gov.sy/home';
 }
